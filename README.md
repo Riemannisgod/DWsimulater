@@ -24,11 +24,11 @@ If you use this dataset in your research, please cite it. This helps us to under
 
 **BibTeX:**
 ```bibtex
-@dataset{your_name_2024_18805551,
-  author       = {Your Name or Lab Name},
-  title        = {{Tornado.cash Transaction Behavior Dataset}},
-  month        = jun,
-  year         = 2024,
+@dataset{TGweaver_18805551,
+  author       = {Fajie Wu},
+  title        = {{Tornado.cash Transaction Dataset}},
+  month        = Jan,
+  year         = 2026,
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.18805551},
   url          = {https://doi.org/10.5281/zenodo.18805551}
